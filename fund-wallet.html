@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fund Wallet | S³ DATA HUB</title><style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    padding: 20px;
+    color: #172554;
+}
+
+.container {
+    max-width: 450px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+h1 {
+    text-align: center;
+    color: #071b3a;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.balance {
+    background: #071b3a;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.balance h3 {
+    color: #f5c542;
+    margin-bottom: 10px;
+}
+
+.amount {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    background: white;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #071b3a;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.notice {
+    background: #fff8dc;
+    color: #795900;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 18px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #071b3a;
+    text-decoration: none;
+}
+</style></head><body><div class="container"><h1>S³ DATA HUB</h1>
+<p class="subtitle">Fund Your Wallet</p><div class="balance">
+<h3>AVAILABLE BALANCE</h3>
+<div class="amount">₦0.00</div>
+</div><form id="fundForm"><label>Enter Amount (₦)</label>
+<input type="number" min="100" placeholder="Minimum ₦100" required>
+
+<label>Select Payment Method</label>
+<select required>
+
+<option value="">Choose Payment Method</option>
+<option>Bank Transfer</option>
+<option>Card Payment</option>
+</select><button type="submit">Proceed to Fund Wallet</button>
+
+</form><div class="notice">
+Payment gateway integration is coming soon. Do not transfer money to any account based on this demonstration page.
+</div><a href="dashboard.html" class="back">← Back to Dashboard</a>
+
+</div><script>
+document.getElementById("fundForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    alert("Wallet funding interface is ready! Payment gateway integration is coming soon.");
+});
+</script></body>
+</html>

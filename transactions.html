@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transactions | S³ DATA HUB</title><style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    padding: 20px;
+    color: #172554;
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+h1 {
+    text-align: center;
+    color: #071b3a;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.box {
+    background: #f1f5f9;
+    padding: 18px 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.box h3 {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.box p {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.transaction {
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.transaction h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.transaction p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.status {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.empty {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #071b3a;
+    text-decoration: none;
+}
+</style>
+</head>
+  <body>
+    <div class="container">
+      <h1>S³ DATA HUB</h1>
+<p class="subtitle">Transaction History</p>
+      <div class="summary"><div class="box">
+<h3>Total Transactions</h3>
+<p>0</p>
+</div>
+        <div class="box">
+<h3>Successful</h3>
+<p>0</p>
+</div>
+      </div>
+      <h3 style="margin-bottom:15px;">Recent Transactions</h3><div class="empty">
+<p>No transactions yet.</p>
+<p>Your transactions will appear here.</p>
+</div>
+      <a href="dashboard.html" class="back">← Back to Dashboard</a>
+
+</div>
+  </body>
+</html>
