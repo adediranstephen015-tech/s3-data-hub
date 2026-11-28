@@ -106,10 +106,16 @@ button {
 </form><p class="login">
 Already have an account?
 <a href="login.html">Login</a>
-</p></div><script>
-document.getElementById("registerForm").addEventListener("submit", function(e) {
+</p></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script>
+document.getElementById("registerForm").addEventListener("submit", async function(e) {
     e.preventDefault();
 
+    const fullName = document.getElementById("fullname").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value;
     const confirmPassword = document.getElementById("confirmPassword").value;
 
@@ -118,7 +124,32 @@ document.getElementById("registerForm").addEventListener("submit", function(e) {
         return;
     }
 
-    alert("Registration page is ready! Database connection is coming next.");
+    try {
+        const { data, error } = await supabaseClient.auth.signUp({
+            email: email,
+            password: password,
+            options: {
+                data: {
+                    full_name: fullName,
+                    phone: phone
+                }
+            }
+        });
+
+        if (error) {
+            alert(error.message);
+            return;
+        }
+
+        alert("Registration successful! Check your email if confirmation is required.");
+        window.location.href = "login.html";
+
+    } catch (error) {
+        alert("Something went wrong. Please try again.");
+        console.error(error);
+    }
 });
-</script></body>
+</script>
+  
+</body>
 </html>
