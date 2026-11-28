@@ -140,7 +140,7 @@ document.getElementById("registerForm").addEventListener("submit", async functio
             alert(error.message);
             return;
         }
-
+console.log("Registration response:", data);
         alert("Registration successful! Check your email if confirmation is required.");
         window.location.href = "login.html";
 
