@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#07152e">
+    <title>S³ DATA HUB</title><style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f4f6fa;
+        color: #172554;
+    }
+
+    header {
+        background: #071b3a;
+        color: white;
+        padding: 22px;
+        text-align: center;
+    }
+
+    header h1 {
+        color: #f5c542;
+        font-size: 27px;
+    }
+
+    header p {
+        margin-top: 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 45px 20px;
+        background: white;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+        margin-bottom: 12px;
+    }
+
+    .hero p {
+        color: #64748b;
+        line-height: 1.6;
+    }
+
+    .btn {
+        display: inline-block;
+        background: #f5c542;
+        color: #071b3a;
+        padding: 13px 25px;
+        margin-top: 22px;
+        border-radius: 7px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .services {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .services h2 {
+        margin-bottom: 20px;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .card {
+        background: white;
+        padding: 25px 10px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px #00000010;
+    }
+
+    .card h3 {
+        margin-bottom: 8px;
+    }
+
+    footer {
+        background: #071b3a;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 25px;
+    }
+</style>
+
+</head><body><header>
+    <h1>S³ DATA HUB</h1>
+    <p>Your Trusted Data & Airtime Platform</p>
+</header><section class="hero">
+    <h2>Welcome to S³ DATA HUB</h2>
+    <p>Buy affordable data and airtime conveniently, quickly and securely.</p>
+    <a href="#services" class="btn">Explore Services</a>
+  <a href="register.html" class="btn">Create Account</a>
+
+<a href="login.html" class="btn">Login</a>
+</section><section class="services" id="services">
+    <h2>Our Services</h2><div class="cards">
+    <div class="card">
+        <h3>📱 MTN</h3>
+        <p>Data & Airtime</p>
+    </div>
+
+    <div class="card">
+        <h3>📱 Airtel</h3>
+        <p>Data & Airtime</p>
+    </div>
+
+    <div class="card">
+        <h3>📱 Glo</h3>
+        <p>Data & Airtime</p>
+    </div>
+
+    <div class="card">
+        <h3>📱 9mobile</h3>
+        <p>Data & Airtime</p>
+    </div>
+</div>
+
+</section><footer>
+    <p>© 2026 S³ DATA HUB</p>
+    <p>All Rights Reserved.</p>
+</footer>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("S³ DATA HUB is ready"))
+      .catch(error => console.log("Service Worker error:", error));
+  });
+}
+  </script>
+</body>
+</html>
