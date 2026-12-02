@@ -117,7 +117,21 @@ button {
 Payment gateway integration is coming soon. Do not transfer money to any account based on this demonstration page.
 </div><a href="dashboard.html" class="back">← Back to Dashboard</a>
 
-</div><script>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script>
+async function checkUserSession() {
+    const { data, error } = await supabaseClient.auth.getSession();
+
+    if (error || !data.session) {
+        window.location.replace("login.html");
+    }
+}
+
+checkUserSession();
+</script>
+<script>
 document.getElementById("fundForm").addEventListener("submit", function(e) {
     e.preventDefault();
 
