@@ -106,6 +106,7 @@ button {
 
 </form><p class="register">
 Don't have an account?
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="supabase-config.js"></script>
 
@@ -131,10 +132,11 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
         window.location.href = "dashboard.html";
 
     } catch (error) {
-    alert("Login error: " + error.message);
-    console.error(error);
-}
+        alert("Login error: " + error.message);
+        console.error(error);
+    }
 });
 </script>
-  </body>
+
+</body>
 </html>
